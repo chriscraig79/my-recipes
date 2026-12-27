@@ -1,0 +1,86 @@
+id: beef-bibimbap
+title: Beef Bibimbap
+titleHtml: Beef <em>Bibimbap</em>
+label: Main course
+servings: '4'
+time: 50 min
+timeMins: 50
+cookedIn: Hob
+description: Korean rice bowls topped with soy and sesame beef, seasoned vegetables and a fried egg, all mixed together with a sweet, spicy gochujang sauce.
+tags:
+  - beef
+  - eggs
+  - rice
+  - spinach
+  - carrot
+  - mushroom
+  - stir-fry
+ingredients:
+  - name: Rump steak
+    amount: 400g
+    prep: very thinly sliced across the grain (or beef mince)
+  - name: Sushi rice
+    amount: 300g
+    prep: or other short-grain rice
+  - name: Eggs
+    amount: 4 large
+  - name: Baby spinach
+    amount: 250g
+  - name: Beansprouts
+    amount: 300g
+  - name: Carrots
+    amount: '2'
+    prep: cut into thin matchsticks
+  - name: Mushrooms
+    amount: 200g
+    prep: shiitake or chestnut, sliced
+  - name: Garlic cloves
+    amount: '4'
+    prep: finely grated
+  - name: Gochujang
+    amount: 4 tbsp
+    prep: Korean chilli paste
+  - name: Soy sauce
+    amount: 3 tbsp
+  - name: Sesame oil
+    amount: 3 tbsp
+  - name: Brown sugar
+    amount: 2 tbsp
+  - name: Rice vinegar
+    amount: 1 tbsp
+  - name: Vegetable oil
+    amount: 3 tbsp
+  - name: Salt
+    amount: to taste
+  - name: Sesame seeds
+    amount: 1 tbsp
+    prep: toasted
+  - name: Spring onions
+    amount: '2'
+    prep: finely sliced
+  - name: Kimchi
+    amount: 100g
+    prep: to serve (optional)
+steps:
+  - title: Marinate the beef
+    content: Mix the beef with the {{3 tbsp}} soy sauce, {{1 tbsp}} of the sesame oil, {{1 tbsp}} of the brown sugar and half the garlic. Leave to marinate while you get everything else ready.
+  - title: Make the sauce
+    content: Stir together the {{4 tbsp}} gochujang, {{1 tbsp}} rice vinegar, {{1 tbsp}} of the sesame oil, the remaining {{1 tbsp}} of brown sugar and {{1 tbsp}} water until smooth. Taste, and add a little more sugar if you want it milder.
+  - title: Cook the rice
+    content: Rinse the rice in cold water until the water runs almost clear, then cook it according to the packet instructions. Keep it covered off the heat until you're ready to serve.
+    timer: ⏱ 20–25 minutes
+  - title: Blanch the greens
+    content: While the rice cooks, bring a large pan of water to the boil. Cook the beansprouts for 2 minutes, then lift them out with a slotted spoon and drain well. Add the spinach to the same water for 30 seconds until wilted, then drain, cool under cold water and squeeze out as much liquid as you can. Keeping them separate, toss both with the remaining garlic, the remaining {{1 tbsp}} of sesame oil and a pinch of salt.
+    timer: ⏱ 3 minutes
+  - title: Fry the carrots and mushrooms
+    content: Heat {{1 tbsp}} of the vegetable oil in a large frying pan over a medium-high heat. Fry the carrots with a pinch of salt for 2–3 minutes until just softened, then tip onto a plate. Fry the mushrooms in the same pan for 4–5 minutes until golden, and set aside next to the carrots.
+    timer: ⏱ 6–8 minutes
+  - title: Cook the beef
+    content: Turn the heat up to high and add another {{1 tbsp}} of vegetable oil. Spread the beef out in the pan, in two batches if it's crowded, and fry until browned at the edges and the marinade has turned sticky. If using mince, cook it until no pink remains.
+    timer: ⏱ 3–5 minutes
+  - title: Fry the eggs
+    content: Wipe out the pan and heat the last {{1 tbsp}} of vegetable oil over a medium heat. Fry the eggs until the whites are set but the yolks are still runny.
+    timer: ⏱ 3 minutes
+  - title: Build the bowls
+    content: Divide the hot rice between bowls. Arrange the beef, spinach, beansprouts, carrots and mushrooms in separate piles on top, and put a fried egg in the middle of each. Scatter with the sesame seeds and spring onions, and serve with the kimchi and gochujang sauce. Mix it all together before eating.
+notes: Bibimbap means "mixed rice", so stir everything together at the table and let the egg yolk and sauce coat the rice. The vegetables are fine at room temperature, so only the rice, beef and eggs need to be hot. Putting the steak in the freezer for 20–30 minutes makes it much easier to slice thinly. Gochujang varies in heat, so serve the sauce on the side and start with a spoonful, or leave it off for children and use a little soy sauce and sesame oil instead. For a crispy base like the hot stone bowl version, press the cooked rice into an oiled frying pan and leave it over a medium heat for about 5 minutes without stirring. For a vegetarian version, swap the beef for firm tofu and leave out the kimchi or use a vegan one, as most kimchi contains fish sauce.

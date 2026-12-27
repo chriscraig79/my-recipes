@@ -24,6 +24,8 @@ Bay leaves:
   section: Dry Goods & Spices
 BBQ sauce:
   section: Tinned & Jarred
+Beansprouts:
+  section: Fruit & Veg
 Beef silverside joint:
   section: Meat & Fish
 Beef stock:
@@ -178,6 +180,8 @@ Garlic mayonnaise:
   section: Other
 Garlic powder:
   section: Dry Goods & Spices
+Gochujang:
+  section: Tinned & Jarred
 Greek yoghurt:
   section: Deli & Dairy
 Green chillies:
@@ -215,6 +219,8 @@ Japanese cucumbers:
 Jasmine rice:
   section: Dry Goods & Spices
 Ketchup:
+  section: Tinned & Jarred
+Kimchi:
   section: Tinned & Jarred
 Lamb neck fillet:
   section: Meat & Fish
@@ -318,6 +324,8 @@ Rolled beef brisket:
   section: Meat & Fish
 Rosemary sprigs:
   section: Fruit & Veg
+Rump steak:
+  section: Meat & Fish
 Salmon fillets:
   section: Meat & Fish
 Salt:
@@ -357,6 +365,8 @@ Streaky bacon rashers:
 Sugar:
   section: Dry Goods & Spices
 Sunflower oil:
+  section: Dry Goods & Spices
+Sushi rice:
   section: Dry Goods & Spices
 Sweet potatoes:
   section: Fruit & Veg
